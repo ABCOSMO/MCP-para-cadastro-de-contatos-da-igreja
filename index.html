@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="banner"></div>
+        <div class="banner-overlay"></div>
+        <img src="images/logo.png" alt="Logo" class="logo">
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <h1>Formulário de Contato</h1>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="endereco">Endereço</label>
+                    <textarea id="endereco" name="endereco" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Você tem necessidade de ser atendido por um Pastor?</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="pastor_sim" name="pastor" value="sim" required>
+                            <label for="pastor_sim">Sim</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="pastor_nao" name="pastor" value="nao">
+                            <label for="pastor_nao">Não</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-cadastrar" type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - MMUC - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>

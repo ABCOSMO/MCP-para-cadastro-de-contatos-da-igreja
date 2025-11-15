@@ -1,0 +1,21 @@
+{
+    "name": "alexandre/cadastro-igreja",
+    "description": "Projeto que cadastra fieis da igreja",
+    "version": "1.0.0",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Mmc\\Igreja\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alexandre Bruno Cosmo",
+            "email": "abcosmo04@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "phpoffice/phpspreadsheet": "^5.2"
+    }
+}
